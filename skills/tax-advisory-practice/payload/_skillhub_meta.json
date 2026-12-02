@@ -1,0 +1,70 @@
+{
+  "name": "财税中介机构AI合规咨询服务转型专题",
+  "version": "3.18.100",
+  "source": "local",
+  "skillId": "tax-advisory-practice",
+  "installedAt": 0,
+  "examples_zh": [
+    "涉税专业服务机构执业规范有哪些",
+    "税务服务合同和业务约定书怎么写",
+    "事务所数据安全和执业风险怎么分级",
+    "税务师事务所怎么用AI做数智化转型",
+    "IMA对标的数智财税人才怎么培养"
+  ],
+  "examples_en": [
+    "Tax policy query: 涉税专业服务机构执业规范有哪些"
+  ],
+  "description_zh": "财税中介机构AI合规咨询服务转型专题（供给侧·B视角）。覆盖涉税专业服务执业规范、三级复核与质量控制、咨询项目承接/交付SOP、税务服务合同与收费、数据安全与执业风险分级、AI数智化执业落地、IMA对标人才培养，配套机构专属模板与工具，与「企业合规指引」（需求侧·A视角）配套。",
+  "description_en": "Professional tax skill for tax advisory practice: intelligent analysis, compliance review, and risk identification.",
+  "iconSource": "letter:auto",
+  "installedContentHash": "sha256:9f11e1f91b8b319845eaa7b8c886c7a0b9dcbdfcbc6ef07149d9d4da5e64e23f",
+  "tags": [
+    "税务师事务所",
+    "财税咨询",
+    "涉税专业服务",
+    "三级复核",
+    "质量控制",
+    "执业风险",
+    "数据安全",
+    "咨询SOP",
+    "AI数智化",
+    "IMA人才"
+  ],
+  "board": "B",
+  "is_core": false,
+  "download_url": "https://api.skillhub.cn/api/v1/download?slug=tax-advisory-practice",
+  "service_url": "https://mcp.aitaxs.top/api/services/tax-policy-knowledge/mcp",
+  "topics": [
+    "税务师合规咨询",
+    "涉税专业服务",
+    "三级复核",
+    "质量控制",
+    "咨询项目SOP",
+    "税务服务合同",
+    "执业风险分级",
+    "涉税数据安全",
+    "AI数智化执业",
+    "IMA人才"
+  ],
+  "keywords": [
+    "税务师事务所",
+    "财税咨询",
+    "涉税专业服务",
+    "涉税专业服务管理办法",
+    "58号令",
+    "三级复核",
+    "工作底稿复核",
+    "质量控制",
+    "咨询项目承接",
+    "咨询交付SOP",
+    "业务约定书",
+    "税务服务合同",
+    "咨询收费",
+    "执业风险分级",
+    "数据安全"
+  ],
+  "author": "Joyxj2devs Team",
+  "license": "MIT-0",
+  "summary": "财税中介机构AI合规咨询服务转型：执业规范·三级复核·咨询SOP·数据安全·AI执业·IMA人才，配套模板工具，与「企业合规指引」（需求侧）配套。",
+  "category": "professional"
+}
